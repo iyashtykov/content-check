@@ -1,5 +1,5 @@
 {
-  "name": "Ask prompt extension",
+  "name": "Check content extension",
   "type": "helper",
   "properties": {
     "user_type": "all",
